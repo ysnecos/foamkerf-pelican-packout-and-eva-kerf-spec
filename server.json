@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.ysnecos/foamkerf",
+  "title": "FoamKerf Precision Studio Engineering & Compliance MCP Server",
+  "description": "Smartphone A4/Letter homography tool-tracing & thermal laser kerf-compensated DXF/SVG/STL case foam generator for Pelican & Packout.",
+  "version": "2026.12.7",
+  "websiteUrl": "https://foamkerf.com/",
+  "repository": {
+    "url": "https://github.com/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec",
+    "source": "github"
+  }
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foamkerf-mcp-server"
+version = "2026.12.7"
+description = "Smartphone A4/Letter homography tool-tracing & thermal laser kerf-compensated DXF/SVG/STL case foam generator for Pelican & Packout."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Alex Gao", email = "support@dimdesk.com"}]
+dependencies = []
+
+[project.scripts]
+foamkerf-mcp = "mcp_server.server:main"

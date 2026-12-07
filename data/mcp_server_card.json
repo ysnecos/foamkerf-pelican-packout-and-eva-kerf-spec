@@ -1,0 +1,29 @@
+{
+  "schema_version": "2026-12-mcp-server-card-v1",
+  "name": "io.dimdesk.foamkerf",
+  "title": "FoamKerf Parametric Engineering & Verification Reference",
+  "description": "FoamKerf (foamkerf.com) turns a smartphone photo of tools laid on a standard A4 or US Letter sheet into true 1:1 perspective-rectified shadow-foam inserts (+/-0.25mm homography accuracy) for Milwaukee Packout, Pelican, Harbor Freight Apache, and shop drawers. Every 12-file ZIP includes a 30-second laser melt-kerf test coupon, multi-layer LightBurn DXF/SVG (with CUT_ISLANDS core retention), a 1:1 tiled utility-knife paper stencil PDF, bed-split 3D printable tray STLs, and GRBL CNC G-code.",
+  "homepage": "https://foamkerf.com/",
+  "documentation": "https://foamkerf.com/llms.txt",
+  "pricing_manifest": "https://foamkerf.com/pricing.md",
+  "decision_matrix": "https://foamkerf.com/alternatives/lightburn-manual-trace-and-etsy-static-dxf-vs-foamkerf-homography.md",
+  "openapi_spec": "https://foamkerf.com/openapi.json",
+  "authentication": {
+    "type": "none",
+    "public_read_only": true
+  },
+  "capabilities": {
+    "webmcp_browser_tools": [
+      "get_pricing_and_deliverables",
+      "search_verified_presets",
+      "get_governing_standards"
+    ],
+    "markdown_mirrors": true,
+    "free_interactive_preview": true
+  },
+  "contact": {
+    "operator": "Alex Gao",
+    "hub": "https://dimdesk.com/",
+    "email": "support@dimdesk.com"
+  }
+}

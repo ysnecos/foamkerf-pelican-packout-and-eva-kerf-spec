@@ -12,9 +12,9 @@
 | Plan / Tier | Exact Price (USD) | Billing Type | Unpacked Deliverables Included | Direct Entry / Checkout URL |
 | :--- | :--- | :--- | :--- | :--- |
 | **Free Smartphone A4/Letter Trace & Case Fit Preview** | `$0.00` | `free` | Select Pelican/Packout/ToughSystem/U.S. General drawer presets or trace tools on an A4/Letter sheet in browser | https://foamkerf.com/ |
-| **Single 24h Shadow-Foam Pass** | `$12.90` | `one-time` | 12-File Production ZIP (00_TEST_FIRST 30-Sec Laser Kerf Fit Coupon + Multi-Layer LightBurn .SVG/.DXF with Retained Center Islands + 1:1 Tiled Utility-Knife Stencil PDF + Bed-Split Watertight 3D Tray .STL + GRBL Router .NC) — zero auto-renewal | https://buy.stripe.com/3cI3cw74HdMQ0zQfZZ0Ba0M |
-| **Pro 5S & Rig Builder Monthly** | `$19.00/mo` | `monthly` | Unlimited custom foam inserts across 200+ Pelican, Milwaukee Packout, DeWalt, Snap-on & camera case profiles | https://buy.stripe.com/00w4gA9cP9wAciy3dd0Ba0N |
-| **Shop & Aviation 5S Annual** | `$159.00/yr` | `annual` | 365-day commercial tool-crib shadow board & case foam CAD generation | https://buy.stripe.com/3cIcN6bkXdMQ96m2990Ba0O |
+| **Single 24h Shadow-Foam Pass** | `$12.90` | `one-time` | 12-File Production ZIP (00_TEST_FIRST 30-Sec Laser Kerf Fit Coupon + Multi-Layer LightBurn .SVG/.DXF with Retained Center Islands + 1:1 Tiled Utility-Knife Stencil PDF + Bed-Split Watertight 3D Tray .STL + GRBL Router .NC) — zero auto-renewal | https://foamkerf.com/api/checkout-redirect?tier=single&ref=spec_md |
+| **Pro 5S & Rig Builder Monthly** | `$19.00/mo` | `monthly` | Unlimited custom foam inserts across 200+ Pelican, Milwaukee Packout, DeWalt, Snap-on & camera case profiles | https://foamkerf.com/api/checkout-redirect?tier=pro&ref=spec_md |
+| **Shop & Aviation 5S Annual** | `$159.00/yr` | `annual` | 365-day commercial tool-crib shadow board & case foam CAD generation | https://foamkerf.com/api/checkout-redirect?tier=annual&ref=spec_md |
 
 ***
 

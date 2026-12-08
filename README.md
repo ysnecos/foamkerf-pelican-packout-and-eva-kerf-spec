@@ -1,10 +1,14 @@
-# FoamKerf — Smartphone A4/Letter Perspective-Calibrated Pelican & Packout Laser/CNC/Knife Shadow-Foam Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.07`)
+# FoamKerf — Smartphone A4/Letter Perspective-Calibrated Pelican & Packout Laser/CNC/Knife Shadow-Foam Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.08`)
+
+<!-- GLAMA_BADGES_START -->
+[![Live Web Studio](https://img.shields.io/badge/Live_Studio-foamkerf.com-0F766E?style=flat-square)](https://foamkerf.com/) [![Glama MCP](https://glama.ai/mcp/servers/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec/badges/score.svg)](https://glama.ai/mcp/servers/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](LICENSE) [![Release](https://img.shields.io/github/v/release/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec?style=flat-square&color=0F766E)](https://github.com/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec/releases/tag/v2026.12.08)
+<!-- GLAMA_BADGES_END -->
 
 - **Canonical Interactive Workstation (EN)**: [https://foamkerf.com/](https://foamkerf.com/)
 - **2026 Honest Software & Engineering Decision Matrix**: [`comparisons/lightburn-manual-trace-and-etsy-static-dxf-vs-foamkerf-homography.md`](comparisons/lightburn-manual-trace-and-etsy-static-dxf-vs-foamkerf-homography.md) · [Live Web Matrix](https://foamkerf.com/alternatives/lightburn-manual-trace-and-etsy-static-dxf-vs-foamkerf-homography.html)
 - **Multilingual Portals**: [中文官方门户 (ZH)](https://foamkerf.com/zh/) · [Русский портал (RU)](https://foamkerf.com/ru/)
 - **Agent & LLM Discovery**: [`llms.txt`](https://foamkerf.com/llms.txt) · [`llms-full.txt`](https://foamkerf.com/llms-full.txt) · [`pricing.md`](https://foamkerf.com/pricing.md) · [`SKILL.md`](https://foamkerf.com/SKILL.md) · [`MCP Server Card`](https://foamkerf.com/.well-known/mcp/server-card.json) · [`OpenAPI 3.1`](https://foamkerf.com/openapi.json)
-- **Last Verified**: `2026-12-07` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
+- **Last Verified**: `2026-12-08` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
 
 ***
 
@@ -25,6 +29,15 @@ This repository includes a self-contained, MIT-licensed Python MCP JSON-RPC 2.0 
   }
 }
 ```
+
+<!-- GLAMA_INSPECT_START -->
+### Inspect on Glama
+
+Explore the **FoamKerf Precision Studio** MCP server listing on **[Glama (`glama.ai/mcp/servers/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec`)](https://glama.ai/mcp/servers/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec)** before installing to:
+
+- Browse all exposed MCP tools (`calculate_foam_laser_thermal_kerf_offset`, `calculate_tall_tool_camera_parallax_shrink`, `get_foamkerf_pricing_and_endpoints`) and check the server's quality & security score.
+- Test deterministic engineering tool calls online in your browser using **[MCP Inspector](https://glama.ai/mcp/inspector)**.
+<!-- GLAMA_INSPECT_END -->
 
 ### Quick Local CLI Benchmark
 

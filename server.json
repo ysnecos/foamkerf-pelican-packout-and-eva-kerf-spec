@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ysnecos/foamkerf-mcp",
-  "title": "FoamKerf Shadow Foam CAD",
-  "description": "Laser foam negative-kerf offset & smartphone camera parallax tool-outline calculator.",
+  "name": "com.foamkerf/foamkerf-mcp",
+  "title": "FoamKerf Tool Shadow Foam CAD",
+  "description": "Pelican, Nanuk & Milwaukee Packout EVA/Kaizen tool foam laser kerf-offset calculator.",
   "websiteUrl": "https://foamkerf.com/",
   "repository": {
     "url": "https://github.com/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec",
     "source": "github"
   },
-  "version": "2026.12.8",
+  "version": "2026.12.11",
   "remotes": [
     {
       "type": "streamable-http",

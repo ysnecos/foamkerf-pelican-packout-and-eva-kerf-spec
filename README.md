@@ -1,5 +1,15 @@
 # FoamKerf — Smartphone A4/Letter Perspective-Calibrated Pelican & Packout Laser/CNC/Knife Shadow-Foam Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.08`)
 
+<!-- VIDEO_WALKTHROUGH_2026 -->
+## 30-Second 1080p Live CAD / Workbook Walkthrough
+
+[![FoamKerf — 30s 1080p Pelican/Packout Tool Shadow Foam Optical Trace & Kerf DXF Walkthrough](https://github.com/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec/releases/download/v2026.12.11/04_FoamKerf_Poster_1920x1080.png)](https://github.com/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec/releases/download/v2026.12.11/04_FoamKerf_30s_1080p_YouTube_Reddit.mp4)
+
+- **Watch / Download 16:9 1080p MP4**: [04_FoamKerf_30s_1080p_YouTube_Reddit.mp4](https://github.com/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec/releases/download/v2026.12.11/04_FoamKerf_30s_1080p_YouTube_Reddit.mp4)
+- **Watch / Download 9:16 Vertical Shorts/Pinterest MP4**: [04_FoamKerf_30s_1080x1920_Shorts_Pinterest.mp4](https://github.com/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec/releases/download/v2026.12.11/04_FoamKerf_30s_1080x1920_Shorts_Pinterest.mp4)
+- **Try the Live Zero-Login Tool**: [https://foamkerf.com](https://foamkerf.com)
+<!-- /VIDEO_WALKTHROUGH_2026 -->
+
 <!-- GLAMA_BADGES_START -->
 [![Live Web Studio](https://img.shields.io/badge/Live_Studio-foamkerf.com-0F766E?style=flat-square)](https://foamkerf.com/) [![Glama MCP](https://glama.ai/mcp/servers/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec/badges/score.svg)](https://glama.ai/mcp/servers/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](LICENSE) [![Release](https://img.shields.io/github/v/release/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec?style=flat-square&color=0F766E)](https://github.com/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec/releases/tag/v2026.12.08)
 <!-- GLAMA_BADGES_END -->
